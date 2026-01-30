@@ -1,0 +1,12 @@
+Text,Sentiment,Confidence
+I love learning about AI,POSITIVE,99.97
+I do not like the service here,NEGATIVE,99.63
+My car is red in color,POSITIVE,65.5
+I have a car,POSITIVE,99.85
+The meeting is scheduled for 2 PM tomorrow.,POSITIVE,98.09
+The package weighs exactly 5 kilograms.,POSITIVE,53.61
+"""I ordered the blue shirt instead of the red one.""",NEGATIVE,98.04
+The movie lasts for two hours and fifteen minutes.,NEGATIVE,98.41
+The movie lasts for two hours and fifteen minutes.,NEUTRAL,77.12
+I ordered the blue shirt instead of the red one.,NEUTRAL,69.64
+This update is completely broken and unusable.,NEGATIVE,98.01
